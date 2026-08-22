@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="shahd ahmed">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+    <title>verona</title>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-content">
+                <h3>VÉRONA</h3>
+                <ul class="nav-links">
+                    <li><a href="#">COLLECTION</a></li>
+                    <li><a href="#">ABOUT</a></li>
+                    <li><a href="#">EXPLORE</a></li>
+                </ul>
+                <button class="header-btn">INQUIRE</button>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-wrapper">
+            <div class="hero-img">
+                <img src="images/pexels-asysin-9368699.jpg" alt="hero-img">
+            </div>
+            <div class="hero-content">
+                <h1>VÉRONA</h1>
+                <p>A Collection of Extraordinary Spaces</p>
+                <span>SCROLL TO DISCOVER</span>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="content">
+        <div class="wrapper">
+            <div class="content-1">
+                <span>01</span>
+                <h4>THE VERTICAL FORM</h4>
+                <div class="content-img-1">
+                    <img src="images/pexels-asysin-9368699.jpg">
+                </div>
+                <span>Elevation: 340m</span>
+                <span>Glass & Steel</span>
+            </div>
+
+            <div class="content-2">
+                <span>02</span>
+                <h4>LIQUID STRUCTURES</h4>
+                <div class="content-img-2">
+                    <img src="images/istockphoto-828576094-1024x1024.jpg">
+                </div>
+                
+            </div>
+
+            <div class="content-3">
+                <div class="content-info-3">
+                    <span>03</span>
+                    <h4>HORIZONS OF FORM</h4>
+                    <p>Exploring the boundaries of horizontal expansion and its relationship with the surrounding typography.</p>
+                </div>
+                <div class="content-img-3">
+                    <img src="images/pexels-mindaugasskrupskelis-9253332.jpg">
+                </div>
+            </div>
+
+            <div class="content-4">
+                <div class="content-img-4">
+                    <img src="images/pexels-iamhogir-13316322.jpg">
+                </div>
+                <div class="content-info-4">
+                    <span>04</span>
+                    <h3>RHYTHM IN STONE</h3>
+                    <p>The repetition of elements creates a visual cadence, grounding the structure in a sense of permanence.</p>
+                </div>
+            </div>
+
+            <div class="content-5">
+                <div class="content-img-5">
+                    <img src="images/pexels-gustavo-cruz-744734-30560373.jpg">
+                </div>
+                <span>05 — ORGANIC BRUTALISM</span>
+            </div>  
+
+            <div class="content-6">
+                <div class="content-info-6">
+                    <span>06</span>
+                    <h3>GEOMETRIC ASCENT</h3>
+                </div>
+                <div class="content-img-6">
+                    <img src="images/pexels-valeria-drozdova-2148646707-36696583.jpg">
+                </div>
+            </div>
+
+            <div class="content-7">
+                <div class="content-info-7">
+                    <span>07</span>
+                    <h3>THE MONOLITH</h3>
+                    <p>A testament to absolute scale. The structure does not blend with its environment; it dictates it.</p>
+                </div>
+                <div class="content-img-7">
+                    <img src="images/pexels-blackcurrant-great-2016663774-35630649.jpg">
+                </div>
+            </div>
+
+            <div class="content-8">
+                <div class="content-img-8">
+                    <img src="images/pexels-mindaugasskrupskelis-9253339.jpg">
+                </div>
+                <h3>Architecture Beyond Form</h3>
+                <div class="content-info-8">
+                    <span>08</span>
+                    <p>Architectural Works</p>
+                    <span>06</span>
+                    <p>Distinctive Styles</p>
+                    <span>∞</span>
+                    <p>Possibilities in Form</p>
+                </div>
+            </div>
+        </div>     
+    </section>
+
+    <section class="info-section">
+        <div class="info">
+            <h5>The Philosophy</h5>
+            <p>VÉRONA is a curated exploration of monumental spaces.<br> We challenge conventional boundaries, seeking the intersection where engineering<br> logic meets artistic defiance. Every structure is a dialogue between the void and the physical.</p>
+
+        </div>
+    </section>
+
+    <section class="collectios">
+        <div class="collection-img">
+            <img src="images/pexels-asysin-9368699.jpg">
+        </div>
+        <div class="collection-info">
+            <h3>EXPLORE THE EXTRAORDINARY</h3>
+            <button class="info-btn">ENTIRE COLLECTION <i class="fas fa-long-arrow-alt-right"></i></button>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer">
+            <div class="footer-info">
+                <h3>VÉRONA</h3>
+                <p>© 2024 VÉRONA ARCHITECTURAL EXHIBITION. ALL RIGHTS RESERVED.</p>
+            </div>
+
+            <div class="footer-links">
+                <ul class="footer-links">
+                    <li><a href="#">Collection</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Explore</a></li>
+                    <li><a href="#">Privacy</a></li>
+                    <li><a href="#">Press</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+  // Navbar scroll
+  const nav = document.querySelector('.navbar');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 60);
+  });
+
+  // Scroll reveal
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll('.reveal, .reveal-left, .reveal-right')
+    .forEach(el => observer.observe(el));
+</script>
+    
+</body>
+</html>
